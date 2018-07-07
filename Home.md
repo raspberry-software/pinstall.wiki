@@ -1,1 +1,2 @@
-Welcome to the pinstall wiki!
+# Welcome to the pinstall wiki!
+# Test
